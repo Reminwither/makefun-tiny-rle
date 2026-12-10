@@ -3,5 +3,4 @@
 [![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/Reminwither/makefun-tiny-rle/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
 
 # Tiny RLE
-
-Run-length encodes A-Z input lines into length-plus-letter form.
+RLE encodes letter lines.
